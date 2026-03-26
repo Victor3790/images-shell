@@ -1,4 +1,6 @@
 #!/bin/bash
+# This script will resize and crop images using imagick to adapt them for the gallery.
+# The new images will be in the resiezed directory.
 
 RESIZED_IMAGE_DIR="resized"
 
