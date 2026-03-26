@@ -6,6 +6,7 @@ files=(*.heic)
 
 if [ ${#files[@]} -gt 0 ]; then
 	for file in "${files[@]}"; do
-		echo "$file"
+		name="${file%.*}"
+		~/magick "$file" "${name}.jpg"
 	done
 fi
